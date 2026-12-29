@@ -1,30 +1,37 @@
-## Hi there 👋
-# Zakhar Sheiko
+# Hello, I'm Zakhar Sheiko!
 
-Applied Mathematics & Computational Physics
+I'm a student from Ukraine studying rocket propulsion.
+My main interests are computational physics, applied
+mathematics, and rocket engineering.
+
+I don't consider myself a professional software developer
+or an expert in rocket propulsion yet. Most of my projects
+are driven by curiosity and a desire to understand complex
+physical and mathematical problems.
 
 ## Research interests
 
 - Computational fluid dynamics
 - Mathematical physics
 - Numerical methods
-- Chemical equilibrium
 - Rocket propulsion
-- Parallel computing
+- Computational thermodynamics
 
 ## Current projects
 
-- Engine Calculator — thermodynamic and 
-  performance analysis of liquid rocket engines
-- Numerical simulation of fluid flows
-- Asymptotic analysis of Navier–Stokes equations
+### Engine Calculator
+
+Engine Calculator is a liquid-propellant rocket engine
+(LPRE) design and analysis tool developed in 2026.
+
+The program is designed to calculate the main operating,
+thermodynamic, performance, and geometric parameters
+of liquid rocket engines.
+
+It is written in C++ using the Qt framework.
 
 ## Technologies
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt)
 ![Mathematica](https://img.shields.io/badge/Mathematica-DD1100?style=for-the-badge&logo=wolframmathematica)
-
-## GitHub statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zakharh1ndE&show_icons=true&theme=github_dark)
