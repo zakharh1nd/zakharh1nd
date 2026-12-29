@@ -1,47 +1,36 @@
-<img align="right" src="images/avatarga.png" width="190">
+<img src="images/photo.png" width="240">
 
-# Zakhar Sheiko
+# Hi, I'm Zakhar!
 
-**Rocket Engineering Student**
+I'm a student from Ukraine studying rocket engines.
+I'm interested in physics, mathematics, and rocketry.
 
-*Applied Mathematics · Computational Physics*
+I'm not a professional programmer or rocket engineer yet.
+I just enjoy figuring out how things work and writing
+programs to solve problems that I find interesting.
 
-I'm a student from Ukraine studying rocket propulsion.
+## My projects
 
-My main interests are mathematical modelling,
-computational physics, and numerical methods.
+### [Engine Calculator](https://github.com/USERNAME/Engine-Calculator)
 
-My projects are driven by scientific curiosity
-and a desire to understand complex physical
-and mathematical problems.
+My first major software project is a program for calculating
+liquid-propellant rocket engine parameters.
 
-<br clear="all">
+I started this project in 2026 out of curiosity and a desire
+to better understand rocket engine thermodynamics.
 
-## Research interests
+It's written in C++ with Qt and is still under development.
 
-- Computational fluid dynamics
-- Mathematical physics
+## Things I'm interested in
+
+- Fluid dynamics
+- Applied mathematics
 - Numerical methods
-- Computational thermodynamics
-- Rocket propulsion
+- Thermodynamics
+- Rocket engines
 
-## Featured project
+## Tools I use
 
-### Engine Calculator
-
-A liquid-propellant rocket engine (LPRE) design
-and analysis tool developed in 2026.
-
-Written in C++ using the Qt framework.
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/USERNAME/Engine-Calculator)
-
-[![Download](https://img.shields.io/badge/Download-Latest_Release-2EA44F?style=flat-square)](https://github.com/USERNAME/Engine-Calculator/releases/latest)
-
-<br clear="all">
-
-## Technologies
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt)
-![Mathematica](https://img.shields.io/badge/Mathematica-DD1100?style=for-the-badge&logo=wolframmathematica)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat&logo=qt)
+![Mathematica](https://img.shields.io/badge/Mathematica-DD1100?style=flat&logo=wolframmathematica)
