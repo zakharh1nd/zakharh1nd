@@ -1,4 +1,4 @@
-<img align="right" src="images/photo.png" width="190">
+<img align="right" src="images/avatarga.png" width="190">
 
 # Zakhar Sheiko
 
@@ -28,8 +28,6 @@ and mathematical problems.
 ## Featured project
 
 ### Engine Calculator
-
-<img align="right" src="images/engine-calculator.png" width="280">
 
 A liquid-propellant rocket engine (LPRE) design
 and analysis tool developed in 2026.
