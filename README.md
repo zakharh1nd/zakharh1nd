@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/avatarga.png" width="100%">
+</p>
+
 # Hello, I'm Zakhar Sheiko!
 
 I'm a student from Ukraine studying rocket propulsion.
