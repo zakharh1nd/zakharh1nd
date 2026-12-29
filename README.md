@@ -1,4 +1,4 @@
-<img src="images/photo.png" width="240">
+<img src="images/avatarga.png" width="240">
 
 # Hi, I'm Zakhar!
 
