@@ -1,16 +1,30 @@
 ## Hi there 👋
+# Zakhar Sheiko
 
-<!--
-**zakharh1nd/zakharh1nd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied Mathematics & Computational Physics
 
-Here are some ideas to get you started:
+## Research interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computational fluid dynamics
+- Mathematical physics
+- Numerical methods
+- Chemical equilibrium
+- Rocket propulsion
+- Parallel computing
+
+## Current projects
+
+- Engine Calculator — thermodynamic and 
+  performance analysis of liquid rocket engines
+- Numerical simulation of fluid flows
+- Asymptotic analysis of Navier–Stokes equations
+
+## Technologies
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt)
+![Mathematica](https://img.shields.io/badge/Mathematica-DD1100?style=for-the-badge&logo=wolframmathematica)
+
+## GitHub statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zakharh1ndE&show_icons=true&theme=github_dark)
